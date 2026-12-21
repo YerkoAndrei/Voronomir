@@ -1,14 +1,15 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net8.0-windows</TargetFrameworks>
+    <TargetFrameworks>net10.0</TargetFrameworks>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Stride.Engine" Version="4.2.0.2293" />
-    <PackageReference Include="Stride.Video" Version="4.2.0.2293" />
-    <PackageReference Include="Stride.Physics" Version="4.2.0.2293" />
-    <PackageReference Include="Stride.Navigation" Version="4.2.0.2293" />
-    <PackageReference Include="Stride.Particles" Version="4.2.0.2293" />
-    <PackageReference Include="Stride.UI" Version="4.2.0.2293" />
-    <PackageReference Include="Stride.Core.Assets.CompilerApp" Version="4.2.0.2293" IncludeAssets="build;buildTransitive" />
+    <PackageReference Include="Stride.Engine" Version="4.5.12-beta" />
+    <PackageReference Include="Stride.Audio" Version="4.5.12-beta" />
+    <PackageReference Include="Stride.Video" Version="4.5.12-beta" />
+    <PackageReference Include="Stride.Physics" Version="4.5.12-beta" />
+    <PackageReference Include="Stride.Navigation" Version="4.5.12-beta" />
+    <PackageReference Include="Stride.Particles" Version="4.5.12-beta" />
+    <PackageReference Include="Stride.UI" Version="4.5.12-beta" />
+    <PackageReference Include="Stride.AssetCompiler" Version="4.5.12-beta" IncludeAssets="build;buildTransitive" />
   </ItemGroup>
 </Project>

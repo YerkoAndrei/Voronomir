@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Voronomir.Proyecto.Linux</RootNamespace>
+    <OutputPath>..\Bin\Linux\$(Configuration)\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DisableFastUpToDateCheck>true</DisableFastUpToDateCheck>
+    <StrideCurrentPackagePath>$(MSBuildThisFileDirectory)..\Voronomir\Voronomir.Proyecto.sdpkg</StrideCurrentPackagePath>
+    <StridePlatform>Linux</StridePlatform>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Voronomir\Voronomir.Proyecto.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <StrideUpgradeRecord Include="Stride" Version="4.5.12-beta" />
+  </ItemGroup>
+</Project>

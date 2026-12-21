@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Voronomir.Linux/Voronomir.Linux.csproj" DefaultStartup="true" />
+  <Project Path="Voronomir.Windows/Voronomir.Windows.csproj" />
+  <Project Path="Voronomir/Voronomir.Proyecto.csproj" />
+</Solution>
