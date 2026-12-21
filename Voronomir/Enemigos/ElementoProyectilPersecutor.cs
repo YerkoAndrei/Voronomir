@@ -1,15 +1,16 @@
-﻿using System.Collections.Generic;
-using System.Threading.Tasks;
-using Stride.Core.Mathematics;
-using Stride.Particles.Components;
+﻿using System.Threading.Tasks;
+using System.Collections.Generic;
 using Stride.Engine;
 using Stride.Physics;
+using Stride.Core.Mathematics;
+using Stride.Particles.Components;
 
 namespace Voronomir;
+
 using static Utilidades;
 using static Constantes;
 
-public class ElementoProyectilPersecutor: AsyncScript, IProyectil, IDañable
+public class ElementoProyectilPersecutor : AsyncScript, IProyectil, IDañable
 {
     public ModelComponent modelo;
     public RigidbodyComponent cuerpoDañable;

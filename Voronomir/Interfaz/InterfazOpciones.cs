@@ -2,13 +2,14 @@
 using System.Linq;
 using System.Globalization;
 using Stride.Core.Mathematics;
-using Stride.UI;
 using Stride.Engine;
+using Stride.UI;
 using Stride.UI.Controls;
 using Stride.UI.Panels;
 using Stride.UI.Events;
 
 namespace Voronomir;
+
 using static Utilidades;
 using static Constantes;
 
@@ -83,7 +84,7 @@ public class InterfazOpciones : StartupScript
         ConfigurarBotón(página.FindVisualChildOfType<Grid>("btnR4"), () => EnClicResolución(1920, 1080, "btnR4"));
         ConfigurarBotón(página.FindVisualChildOfType<Grid>("btnR5"), () => EnClicResolución(2560, 1440, "btnR5"));
         ConfigurarBotón(página.FindVisualChildOfType<Grid>("btnR6"), () => EnClicResolución(3840, 2160, "btnR6"));
-        
+
         // Textos
         pestañaGráficos = página.FindVisualChildOfType<Grid>("Gráficos");
         pestañaSonidos = página.FindVisualChildOfType<Grid>("Sonidos");
@@ -464,14 +465,14 @@ public class InterfazOpciones : StartupScript
             MostrarResoluciones(false);
             return;
         }
-        
+
         txtResoluciónActual.Text = resolución.Replace("x", " x ");
         SistemaMemoria.GuardarConfiguración(Configuraciones.resolución, resolución);
         ActualizarResolución(ancho, alto);
         MostrarResoluciones(false);
 
         DesbloquearBotonesResolución();
-        BloquearBotón(página.FindVisualChildOfType<Grid>(botón), true);        
+        BloquearBotón(página.FindVisualChildOfType<Grid>(botón), true);
     }
 
     private void ActualizarResolución(int ancho, int alto)

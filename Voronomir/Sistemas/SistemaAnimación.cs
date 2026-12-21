@@ -1,13 +1,14 @@
 ﻿using System;
 using System.Threading.Tasks;
 using System.Collections.Generic;
-using Stride.Core.Mathematics;
-using Stride.Animations;
 using Stride.Engine;
-using Stride.UI.Panels;
+using Stride.Animations;
 using Stride.UI;
+using Stride.UI.Panels;
+using Stride.Core.Mathematics;
 
 namespace Voronomir;
+
 using static Constantes;
 
 public class SistemaAnimación : AsyncScript
@@ -133,12 +134,12 @@ public class SistemaAnimación : AsyncScript
 
 public class AnimaciónInterfaz()
 {
-     public Grid Elemento { get; set; }
-     public float Duración { get; set; }
-     public float TiempoDelta { get; set; }
-     public float Tiempo { get; set; }
-     public TipoCurva TipoCurva { get; set; }
-     public Thickness MargenInicio { get; set; }
-     public Thickness MargenObjetivo { get; set; }
-     public Action EnFin { get; set; }
+    public Grid Elemento { get; set; }
+    public float Duración { get; set; }
+    public float TiempoDelta { get; set; }
+    public float Tiempo { get; set; }
+    public TipoCurva TipoCurva { get; set; }
+    public Thickness MargenInicio { get; set; }
+    public Thickness MargenObjetivo { get; set; }
+    public Action EnFin { get; set; }
 }

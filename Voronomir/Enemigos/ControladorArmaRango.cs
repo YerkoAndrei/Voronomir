@@ -1,7 +1,8 @@
-﻿using Stride.Core.Mathematics;
-using Stride.Engine;
+﻿using Stride.Engine;
+using Stride.Core.Mathematics;
 
 namespace Voronomir;
+
 using static Constantes;
 
 public class ControladorArmaRango : StartupScript
@@ -27,7 +28,7 @@ public class ControladorArmaRango : StartupScript
         var dirección = Vector3.Normalize(Entity.Transform.WorldMatrix.TranslationVector - (ControladorJuego.ObtenerPosiciónJugador() + alturaObjetivo));
         var rotación = Quaternion.LookRotation(dirección, Vector3.UnitY);
 
-        ControladorCofres.IniciarProyectil(disparador, daño, velocidad, Entity.Transform.WorldMatrix.TranslationVector, rotación, 
+        ControladorCofres.IniciarProyectil(disparador, daño, velocidad, Entity.Transform.WorldMatrix.TranslationVector, rotación,
                                             velocidadRotación, alturaObjetivo);
     }
 }

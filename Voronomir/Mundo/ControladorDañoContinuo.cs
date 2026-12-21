@@ -28,7 +28,7 @@ public class ControladorDañoContinuo : AsyncScript
 
     private async void IntentarDañar()
     {
-        while(cuerpo.Enabled && cuerpo.Collisions.Count > 0)
+        while (cuerpo.Enabled && cuerpo.Collisions.Count > 0)
         {
             Dañar(cuerpo.Collisions.ToArray());
             await Task.Delay(500);

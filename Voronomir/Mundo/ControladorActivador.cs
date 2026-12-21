@@ -3,6 +3,7 @@ using System.Threading.Tasks;
 using Stride.Engine;
 
 namespace Voronomir;
+
 using static Utilidades;
 
 public class ControladorActivador : AsyncScript
@@ -16,7 +17,7 @@ public class ControladorActivador : AsyncScript
     {
         cuerpo = Entity.Get<PhysicsComponent>();
         interfaces = new IActivable[activables.Count];
-        for (int i=0; i < activables.Count; i++)
+        for (int i = 0; i < activables.Count; i++)
         {
             interfaces[i] = ObtenerInterfaz<IActivable>(activables[i]);
         }

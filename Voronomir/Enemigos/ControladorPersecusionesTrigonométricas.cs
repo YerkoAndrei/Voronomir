@@ -1,10 +1,11 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.Linq;
-using Stride.Core.Mathematics;
+using System.Collections.Generic;
 using Stride.Engine;
+using Stride.Core.Mathematics;
 
 namespace Voronomir;
+
 using static Constantes;
 
 public class ControladorPersecusionesTrigonométricas : SyncScript
@@ -28,7 +29,7 @@ public class ControladorPersecusionesTrigonométricas : SyncScript
     {
         if (!PosibleRodearJugador())
             return;
-        
+
         // Circulizar posiciones con trigonometría
         posicionesCirculares = new Vector3[persecutores.Count];
 

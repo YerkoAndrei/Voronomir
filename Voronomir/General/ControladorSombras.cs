@@ -3,6 +3,7 @@ using Stride.Engine;
 using Stride.Rendering.Lights;
 
 namespace Voronomir;
+
 using static Constantes;
 
 public class ControladorSombras : StartupScript

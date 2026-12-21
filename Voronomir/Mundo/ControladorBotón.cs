@@ -1,9 +1,10 @@
 ﻿using System.Collections.Generic;
 using System.Threading.Tasks;
-using Stride.Core.Mathematics;
 using Stride.Engine;
+using Stride.Core.Mathematics;
 
 namespace Voronomir;
+
 using static Utilidades;
 using static Constantes;
 
@@ -36,7 +37,7 @@ public class ControladorBotón : AsyncScript
             if (jugador != null && cuerpo.Enabled)
                 ActivarPorJugador(jugador.ObtenerLlave(llave));
 
-            await Script.NextFrame();            
+            await Script.NextFrame();
         }
     }
 

@@ -6,6 +6,7 @@ using System.Collections.Generic;
 using Stride.Engine;
 
 namespace Voronomir;
+
 using static Utilidades;
 using static Constantes;
 
@@ -209,7 +210,7 @@ public class SistemaMemoria : StartupScript
 
 public class Tiempos
 {
-    public Dictionary<string, float> TiemposFácil {  get; set; }
+    public Dictionary<string, float> TiemposFácil { get; set; }
     public Dictionary<string, float> TiemposNormal { get; set; }
     public Dictionary<string, float> TiemposDifícil { get; set; }
 

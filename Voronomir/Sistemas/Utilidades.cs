@@ -1,7 +1,6 @@
 ﻿using System;
 using System.Linq;
 using System.Threading.Tasks;
-using Stride.Core.Mathematics;
 using Stride.Engine;
 using Stride.Graphics;
 using Stride.Physics;
@@ -9,16 +8,17 @@ using Stride.Rendering.Sprites;
 using Stride.UI;
 using Stride.UI.Controls;
 using Stride.UI.Panels;
+using Stride.Core.Mathematics;
 
 namespace Voronomir;
 
 public static class Utilidades
 {
     // Color botones
-    private static Color colorNormal =      new Color(255, 255, 255, 255);
-    private static Color colorEnCursor =    new Color(200, 200, 200, 250);
-    private static Color colorEnClic =      new Color(155, 155, 155, 250);
-    private static Color colorBloqueado =   new Color(155, 155, 155, 155);
+    private static Color colorNormal = new Color(255, 255, 255, 255);
+    private static Color colorEnCursor = new Color(200, 200, 200, 250);
+    private static Color colorEnClic = new Color(155, 155, 155, 250);
+    private static Color colorBloqueado = new Color(155, 155, 155, 155);
 
     public static CollisionFilterGroupFlags colisionesMarca = CollisionFilterGroupFlags.StaticFilter | CollisionFilterGroupFlags.SensorTrigger;
 

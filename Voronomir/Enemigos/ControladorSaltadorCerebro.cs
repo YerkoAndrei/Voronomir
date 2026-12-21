@@ -1,8 +1,8 @@
 ﻿﻿using System.Linq;
 using System.Threading.Tasks;
-using Stride.Core.Mathematics;
 using Stride.Engine;
 using Stride.Physics;
+using Stride.Core.Mathematics;
 
 namespace Voronomir;
 
@@ -21,7 +21,7 @@ public class ControladorSaltadorCerebro : AsyncScript
         {
             await cuerpo.NewCollision();
 
-            if(cuerpo.Enabled)
+            if (cuerpo.Enabled)
                 Saltar(cuerpo.Collisions.ToArray());
 
             await Script.NextFrame();

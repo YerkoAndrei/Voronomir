@@ -1,7 +1,7 @@
 ﻿using System.Threading.Tasks;
+using Stride.Engine;
 using Stride.Core.Mathematics;
 using Stride.Particles.Components;
-using Stride.Engine;
 
 namespace Voronomir;
 

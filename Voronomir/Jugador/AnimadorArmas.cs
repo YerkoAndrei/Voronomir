@@ -1,10 +1,11 @@
 ﻿using System.Threading;
 using System.Threading.Tasks;
+using Stride.Engine;
 using Stride.Core.Mathematics;
 using Stride.Particles.Components;
-using Stride.Engine;
 
 namespace Voronomir;
+
 using static Utilidades;
 using static Constantes;
 
@@ -82,7 +83,7 @@ public class AnimadorArmas : AsyncScript
             fuegoDerecha.Enabled = false;
         }
 
-        if(partículasIzquierda != null && partículasDerecha != null)
+        if (partículasIzquierda != null && partículasDerecha != null)
         {
             partículasIzquierda.Enabled = false;
             partículasDerecha.Enabled = false;
@@ -247,7 +248,7 @@ public class AnimadorArmas : AsyncScript
         var posiciónDisparoIzquierda = posiciónInicialIzquierda + new Vector3(0, 0, retroceso);
         var posiciónDisparoDerecha = posiciónInicialDerecha + new Vector3(0, 0, retroceso);
 
-        switch(tipoDisparo)
+        switch (tipoDisparo)
         {
             case TipoDisparo.espejo:
                 ejeIzquierda.Position = posiciónDisparoIzquierda;
@@ -311,7 +312,7 @@ public class AnimadorArmas : AsyncScript
                 }
                 break;
         }
-        
+
         switch (tipoDisparo)
         {
             case TipoDisparo.espejo:

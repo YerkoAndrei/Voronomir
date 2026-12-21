@@ -1,14 +1,14 @@
 ﻿using System.Globalization;
 using System.Threading.Tasks;
+using Stride.Engine;
+using Stride.UI;
+using Stride.UI.Panels;
 using Stride.Core.Mathematics;
 using Stride.Core.Serialization;
 using Stride.Rendering.Compositing;
-using Stride.Engine;
-using Stride.UI;
-using Stride.UI.Controls;
-using Stride.UI.Panels;
 
 namespace Voronomir;
+
 using static Constantes;
 
 public class SistemaEscenas : AsyncScript
@@ -60,7 +60,7 @@ public class SistemaEscenas : AsyncScript
         duraciónOcultar = 0.2f;
         duraciónAbrir = 0.4f;
 
-        escenaActual = Content.Load(escenaMenú);
+        escenaActual = Content.Load(escenaPruebas);
         Entity.Scene.Children.Add(escenaActual);
 
         // Traduciones

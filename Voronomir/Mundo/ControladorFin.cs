@@ -2,6 +2,7 @@
 using Stride.Engine;
 
 namespace Voronomir;
+
 using static Utilidades;
 
 public class ControladorFin : AsyncScript

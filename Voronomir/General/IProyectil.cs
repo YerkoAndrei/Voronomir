@@ -1,6 +1,7 @@
 ﻿using Stride.Core.Mathematics;
 
 namespace Voronomir;
+
 using static Constantes;
 
 public interface IProyectil

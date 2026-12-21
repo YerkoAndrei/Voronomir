@@ -2,6 +2,7 @@
 using Stride.Engine;
 
 namespace Voronomir;
+
 using static Utilidades;
 
 public class ControladorActivadorMuerte : StartupScript
@@ -16,7 +17,7 @@ public class ControladorActivadorMuerte : StartupScript
     {
         activo = true;
         interfaces = new IActivable[activables.Count];
-        for (int i=0; i < activables.Count; i++)
+        for (int i = 0; i < activables.Count; i++)
         {
             interfaces[i] = ObtenerInterfaz<IActivable>(activables[i]);
         }
