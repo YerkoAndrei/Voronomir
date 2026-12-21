@@ -1,13 +1,14 @@
-﻿using System.Threading.Tasks;
-using System.Threading;
-using Stride.Core.Mathematics;
-using Stride.UI;
+﻿using System.Threading;
+using System.Threading.Tasks;
 using Stride.Engine;
+using Stride.Input;
+using Stride.UI;
+using Stride.Core.Mathematics;
 using Stride.UI.Controls;
 using Stride.UI.Panels;
-using Stride.Input;
 
 namespace Voronomir;
+
 using static Utilidades;
 using static Constantes;
 
@@ -356,7 +357,7 @@ public class InterfazJuego : SyncScript
 
     public void ActualizarSombraRifle(float opacidad)
     {
-        if(opacidad > 0)
+        if (opacidad > 0)
             sombraRifle.Visibility = Visibility.Visible;
 
         sombraRifle.Opacity = opacidad;
@@ -390,7 +391,7 @@ public class InterfazJuego : SyncScript
 
     public void ActivarLlave(Llaves llave)
     {
-        switch(llave)
+        switch (llave)
         {
             case Llaves.azul:
                 imgLlaveAzul.Visibility = Visibility.Visible;
@@ -409,7 +410,7 @@ public class InterfazJuego : SyncScript
         switch (poder)
         {
             case Poderes.daño:
-                if(activar)
+                if (activar)
                     imgDaño.Visibility = Visibility.Visible;
                 else
                     imgDaño.Visibility = Visibility.Hidden;
@@ -524,7 +525,7 @@ public class InterfazJuego : SyncScript
         }
 
         // Fin
-        imgFinal.Opacity = 1;        
+        imgFinal.Opacity = 1;
         panelDatosFinales.Visibility = Visibility.Visible;
         txtFinalNivel.Visibility = Visibility.Visible;
         txtDificultad.Visibility = Visibility.Visible;
@@ -540,7 +541,7 @@ public class InterfazJuego : SyncScript
     {
         txtCuadrosPorSegundo.Text = Game.UpdateTime.FramePerSecond.ToString("000");
         txtTiempo.Text = FormatearTiempo(ControladorJuego.ObtenerTiempo());
-        txtPosición.Text = ControladorJuego.ObtenerPosiciónJugador().ToString("n3");
+        txtPosición.Text = ControladorJuego.ObtenerPosiciónJugador().ToString();
         txtVelocidad.Text = (ControladorJuego.ObtenerVelocidad() * 10).ToString("n3");
         txtAceleración.Text = ControladorJuego.ObtenerAceleración().ToString("n3");
         txtCampoVisión.Text = ControladorJuego.ObtenerCampoVisión().ToString("000");
