@@ -1,6 +1,6 @@
 !Model
 Id: 42f01256-b2f0-4d1d-b81d-719b59cf45c5
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Rueda.glb
 Skeleton: null
@@ -11,5 +11,6 @@ Materials:
         MaterialInstance:
             Material: cac303be-3ec2-42c3-b983-4c1b3931a098:Modelos/Enemigos/Cerebro/Materiales/Rueda
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     8825d28ccbd2de1e048c8f3b7cb87de9~Rueda.glb: 51c732ae4eac1bcc40bf8ae1e1c74ac7

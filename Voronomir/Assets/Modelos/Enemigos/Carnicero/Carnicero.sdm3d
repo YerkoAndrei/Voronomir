@@ -1,6 +1,6 @@
 !Model
 Id: 48763854-09a1-4fb9-a3da-de443b45ab99
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Carnicero.glb
 Skeleton: 13de2dc3-9064-4d70-8f77-3cc2e8b00616:Modelos/Enemigos/Carnicero/Carnicero Skeleton
@@ -23,5 +23,6 @@ Materials:
         MaterialInstance:
             Material: b0e21474-e5be-4e4d-ab82-04b79f60b1c1:Modelos/Enemigos/Carnicero/Materiales/Cuero
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     b9ad3781224decf933e2ff970aa3efbb~Carnicero.glb: 9b9c9b553dc4035f545cce3946a79f86

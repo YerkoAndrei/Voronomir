@@ -1,6 +1,6 @@
 !Model
 Id: 8eab9d58-a968-415c-90c8-30714b97e7a9
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file TechoSala3.glb
 Skeleton: null
@@ -11,5 +11,6 @@ Materials:
         MaterialInstance:
             Material: 84506824-2a94-4d6a-a66a-1eb628a1532b:Materiales/Mapa/Techo
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     b731bb2aa74ab5f394d52bf237d23f52~TechoSala3.glb: 453ad3189ae6e4c14162771899e0f039

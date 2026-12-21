@@ -1,6 +1,6 @@
 !Model
 Id: 171e2eb7-12ec-414d-8bb4-a6a481b66399
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file AK-47.glb
 Skeleton: null
@@ -15,5 +15,6 @@ Materials:
         MaterialInstance:
             Material: 5247d6c6-bfc2-45fa-88dc-85aebd1f5822:Modelos/Armas/Metralleta/Materiales/Madera
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     71c5716a5adf11b21b28624d7959b89f~AK-47.glb: f6ed9f700a748bef93e41bd8be8c67e0

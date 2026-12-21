@@ -1,6 +1,6 @@
 !Skeleton
 Id: 9c27871a-9398-42c9-86df-b1e44f798eba
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file "Araña.glb"
 PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
@@ -37,5 +37,6 @@ Nodes:
     bbfbd1b03fe3c704ff6f23d87d5727ee: {Name: colmillo.R, Depth: 2}
     e168053a3d8b6b301b676fb77b831455: {Name: cola_01, Depth: 1}
     92aa3831318bf448c9b537d645379b9b: {Name: cola_02, Depth: 2}
+HumanoidBones: {}
 ~SourceHashes:
     "4599703aa072461f40d280fd2306a9c4~Araña.glb": 5099c033321bd3d8bde048ef81799570

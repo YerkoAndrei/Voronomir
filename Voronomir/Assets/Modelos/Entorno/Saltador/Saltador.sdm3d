@@ -1,6 +1,6 @@
 !Model
 Id: a8db6d9b-4574-4dfd-8104-d5fc6b55a011
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Saltador.glb
 Skeleton: null
@@ -15,5 +15,6 @@ Materials:
         MaterialInstance:
             Material: 5de2f794-beb3-4b95-8721-5db623ef51c8:Modelos/Entorno/Saltador/Materiales/Deco
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     7265cbaae683b76a16f06043dbb2d607~Saltador.glb: 23d2c0b0d03aa3e1a242816ca44ff9e5

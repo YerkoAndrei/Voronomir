@@ -1,6 +1,6 @@
 !Model
 Id: 3893b25d-a5b1-463e-989f-5c46a73d1a27
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Cerebro.glb
 Skeleton: null
@@ -19,5 +19,6 @@ Materials:
         MaterialInstance:
             Material: f2b215e3-52d7-435a-a611-6867a29ce8fb:Modelos/Enemigos/Cerebro/Materiales/Deco
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     563e10099352e22b6ea06651c37171aa~Cerebro.glb: 7c0b60d7c2ca52e6b05cec170625ad43

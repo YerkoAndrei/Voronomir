@@ -1,6 +1,6 @@
 !Skeleton
 Id: c4b7cb8e-8aca-49cd-8d06-c4fdbdf2f2b6
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Zombi.glb
 PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
@@ -27,5 +27,6 @@ Nodes:
     55cdaca01acc8efcfc6757630df390ec: {Name: muslo.L, Depth: 2}
     68eddee31eaf60706eff591de32e398e: {Name: canilla.L, Depth: 3}
     a49e4a235ba842a6a13601e3f862b86c: {Name: pie.L, Depth: 4}
+HumanoidBones: {}
 ~SourceHashes:
     be53fa02ac21aad6ba3d2ef27c2c0ed9~Zombi.glb: c0223ea67403cecb66a5f8b67c45ac06

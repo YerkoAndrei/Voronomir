@@ -1,6 +1,6 @@
 !Skeleton
 Id: efc69f95-54aa-405b-a914-b0cafb249827
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Pulga.glb
 PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
@@ -28,5 +28,6 @@ Nodes:
     a3618bad788ef0e2b23ae7947b2a2fa7: {Name: pata.3_02.L, Depth: 2}
     a1244abdfcb1e0941a5611f1c1d7e9a0: {Name: pata.3_03.L, Depth: 3}
     e5a1c1f2f161ffdabc7ca18cd28fc30e: {Name: poto, Depth: 1}
+HumanoidBones: {}
 ~SourceHashes:
     8ea64d41d31e03de4fdbcc6d82aadaeb~Pulga.glb: 1aaa5a61d8a6dccb14f691b4332f6f60

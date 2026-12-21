@@ -1,8 +1,8 @@
 !GraphicsCompositorAsset
 Id: 30c63a5c-58b8-4fb8-b31c-15bbd5213e83
-SerializedVersion: {Stride: 3.1.0.1}
+SerializedVersion: {Stride: 3.1.0.4}
 Tags: []
-Archetype: 823a81bf-bac0-4552-9267-aeed499c40df:DefaultGraphicsCompositorLevel10
+Archetype: 823a81bf-bac0-4552-9267-aeed499c40df:/Stride.Engine/DefaultGraphicsCompositorLevel10
 Cameras:
     de2e75c3b2b23e54162686363f3f138e:
         Id: 064e5ac8-d21d-4f2b-8dc2-54964c07a5ca
@@ -64,7 +64,7 @@ RenderFeatures:
                 EffectName: StrideForwardShadingEffect.ShadowMapCasterCubeMap
             106341b76db9fcda6a033dad16aa708b: !Stride.Rendering.MeshTransparentRenderStageSelector,Stride.Rendering
                 OpaqueRenderStage: ref!! 59f1d4bd-e661-4f85-9c66-7bc9759f9e85
-                EffectName: StrideForwardShadingEffect.ShadowMapCaster
+                EffectName: StrideForwardShadingEffect.ZPrepass
         PipelineProcessors:
             d70f5aee0616e4ab25081ceaf643290c: !Stride.Rendering.MeshPipelineProcessor,Stride.Rendering
                 TransparentRenderStage: ref!! b1fe86cb-ef8f-48ca-82e6-e45738f6e7bc
@@ -112,21 +112,21 @@ RenderFeatures:
             11c8b8ccb522e3cd1dd6688016062a6d: !Stride.Rendering.SimpleGroupToRenderStageSelector,Stride.Rendering
                 RenderStage: ref!! ee3f3531-74a9-42e2-9a9a-420d66f88cc5
                 EffectName: Test
-    93933ad00d0c357d4915ad462cbfd04c: !Stride.Rendering.UI.UIRenderFeature,Stride.UI
+    93933ad00d0c357d4915ad462cbfd04c*: !Stride.Rendering.UI.UIRenderFeature,Stride.UI
         RenderStageSelectors:
             14a071694411235038a102ac3794bb4d: !Stride.Rendering.SimpleGroupToRenderStageSelector,Stride.Rendering
                 RenderGroup*: Group0, Group1, Group2, Group3, Group4, Group5, Group6, Group7, Group8, Group9, Group10, Group11, Group12, Group13, Group14, Group15, Group16, Group17, Group18, Group19, Group20, Group21, Group22, Group23, Group24, Group25, Group26, Group27, Group28, Group29
                 RenderStage: ref!! b1fe86cb-ef8f-48ca-82e6-e45738f6e7bc
                 EffectName: Test
-            45ec094d198b5f0b6e204e5c90ceb6f0*: !Stride.Rendering.SimpleGroupToRenderStageSelector,Stride.Rendering
+            45ec094d198b5f0b6e204e5c90ceb6f0: !Stride.Rendering.SimpleGroupToRenderStageSelector,Stride.Rendering
                 RenderGroup: Group30
                 RenderStage: ref!! cd2388bf-1520-4739-a8a4-c58254842e76
                 EffectName: null
-            9d46e97b056e10e774463aa838e42084*: !Stride.Rendering.SimpleGroupToRenderStageSelector,Stride.Rendering
+            9d46e97b056e10e774463aa838e42084: !Stride.Rendering.SimpleGroupToRenderStageSelector,Stride.Rendering
                 RenderGroup: Group31
                 RenderStage: ref!! cd2388bf-1520-4739-a8a4-c58254842e76
                 EffectName: null
-    9013eab3ea0ef6c98bf133b86c173d45: !Stride.Particles.Rendering.ParticleEmitterRenderFeature,Stride.Particles
+    9013eab3ea0ef6c98bf133b86c173d45*: !Stride.Particles.Rendering.ParticleEmitterRenderFeature,Stride.Particles
         RenderStageSelectors:
             af1bd241305893ef8ff7952184e1cb0b: !Stride.Particles.Rendering.ParticleEmitterTransparentRenderStageSelector,Stride.Particles
                 OpaqueRenderStage: ref!! ee3f3531-74a9-42e2-9a9a-420d66f88cc5
@@ -151,11 +151,6 @@ SharedRenderers:
         GBufferRenderStage: ref!! 59f1d4bd-e661-4f85-9c66-7bc9759f9e85
         PostEffects*: !PostProcessingEffects ref!! 39713196-3f2e-4a55-b898-f671814700bd
         LightShafts: null
-        VRSettings:
-            Enabled: false
-            RequiredApis: {}
-            Overlays: {}
-            RequestPassthrough: false
         SubsurfaceScatteringBlurEffect: null
         MSAALevel*: X2
         MSAAResolver: {}
@@ -175,11 +170,6 @@ SharedRenderers:
         GBufferRenderStage: ref!! 59f1d4bd-e661-4f85-9c66-7bc9759f9e85
         PostEffects: null
         LightShafts: null
-        VRSettings:
-            Enabled: false
-            RequiredApis: {}
-            Overlays: {}
-            RequestPassthrough: false
         SubsurfaceScatteringBlurEffect: null
         MSAALevel*: X2
         MSAAResolver: {}
@@ -240,11 +230,6 @@ SharedRenderers:
         GBufferRenderStage: ref!! 59f1d4bd-e661-4f85-9c66-7bc9759f9e85
         PostEffects: !PostProcessingEffects ref!! ff20ffa9-de5b-4c83-ae37-8016399516ca
         LightShafts: null
-        VRSettings:
-            Enabled: false
-            RequiredApis: {}
-            Overlays: {}
-            RequestPassthrough: false
         SubsurfaceScatteringBlurEffect: null
         MSAALevel: X2
         MSAAResolver: {}

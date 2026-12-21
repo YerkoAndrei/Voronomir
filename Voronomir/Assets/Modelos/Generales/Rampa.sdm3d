@@ -1,6 +1,6 @@
 !Model
 Id: e01784e0-2784-46b0-b413-ff821b238fa6
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Rampa.glb
 Skeleton: null
@@ -12,5 +12,6 @@ Materials:
             Material: a74e9499-aeb8-4eb6-9dcb-3013ae429bc1:Materiales/Mapa/Muro
 DeduplicateMaterials: false
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     e0f82341d0eafe82b5747890ac97b8b4~Rampa.glb: 4eb27e9125843a149488c5bff4ed8876

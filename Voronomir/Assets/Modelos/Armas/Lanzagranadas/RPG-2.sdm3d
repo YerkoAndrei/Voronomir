@@ -1,6 +1,6 @@
 !Model
 Id: 8446cdd3-3139-4136-a668-41cb01e8aa8c
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file RPG-2.glb
 Skeleton: null
@@ -15,5 +15,6 @@ Materials:
         MaterialInstance:
             Material: 2f136e0b-5957-4a79-abe1-bba9bc206f26:Modelos/Armas/Lanzagranadas/Materiales/Madera
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     7bbaf23494e0769f2ee4373553bcf09b~RPG-2.glb: c5d5b850055150cad29fe852577a8f36

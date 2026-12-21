@@ -1,6 +1,6 @@
 !Model
 Id: e2c61240-3de0-4c53-821b-1b0e54af2827
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Dron.glb
 Skeleton: null
@@ -15,5 +15,6 @@ Materials:
         MaterialInstance:
             Material: 6a92c8d5-9b8b-4c7d-ac7d-885b65539ca4:Modelos/Enemigos/Dron/Materiales/Deco
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     eb1594c95f32dab9cfb103083092480b~Dron.glb: 7b7e5b8d385fc837d5aa0d68a383c96b

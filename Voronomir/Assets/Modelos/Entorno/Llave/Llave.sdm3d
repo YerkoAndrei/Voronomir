@@ -1,6 +1,6 @@
 !Model
 Id: 5b896984-0486-4a70-abf8-1a52f64f29a7
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Llave.glb
 Skeleton: null
@@ -11,5 +11,6 @@ Materials:
         MaterialInstance:
             Material: null
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     a58570344394c9ea2d6f50370f57a2f0~Llave.glb: 4be17dce703cc93dcaa4bed429a85bc4

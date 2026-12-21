@@ -1,6 +1,6 @@
 !Skeleton
 Id: 13de2dc3-9064-4d70-8f77-3cc2e8b00616
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Carnicero.glb
 PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
@@ -27,5 +27,6 @@ Nodes:
     b68dd91f37b93ef2226e53f431d62f40: {Name: muslo.L, Depth: 2}
     98ff77a9fe298ff20f06b7f50746d2f7: {Name: canilla.L, Depth: 3}
     341a1bb6a06b0cebb07d82bd8799b896: {Name: pie.L, Depth: 4}
+HumanoidBones: {}
 ~SourceHashes:
     e86547262692aad165907c8136aa1c88~Carnicero.glb: 9b9c9b553dc4035f545cce3946a79f86

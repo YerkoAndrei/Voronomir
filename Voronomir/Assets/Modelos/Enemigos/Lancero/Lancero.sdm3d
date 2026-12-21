@@ -1,6 +1,6 @@
 !Model
 Id: 449f714b-c2f9-4b2d-b6a8-5ed407b77a72
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Lancero.glb
 Skeleton: 07644d29-c766-4552-ad3e-d154d243d8f3:Modelos/Enemigos/Lancero/Lancero Skeleton
@@ -15,5 +15,6 @@ Materials:
         MaterialInstance:
             Material: bef691b9-d545-4dfe-a5e0-1568208f32ad:Modelos/Enemigos/Lancero/Materiales/Armadura
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     db69b113cc0b08c3fe7cd431d7518fa3~Lancero.glb: be1e7c4aee6a48125e688e0035e49e27

@@ -1,6 +1,6 @@
 !Model
 Id: b7213fd4-434b-49e5-9bd2-6846067293d5
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file PisoSala2.glb
 Skeleton: null
@@ -19,5 +19,6 @@ Materials:
         MaterialInstance:
             Material: 71e6d262-23e0-4535-a7ae-9aff8ad6b8ff:Materiales/Mapa/Piso2
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     45157a07dd6ddd5cfc1ac7b67780af27~PisoSala2.glb: 919807b7dac7aed1b07f8548b1216187

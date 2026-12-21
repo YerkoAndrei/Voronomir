@@ -1,6 +1,6 @@
 !ColliderShapeAsset
 Id: 2129aeb9-7517-4624-82be-afdbbd53c95f
-SerializedVersion: {Stride: 3.0.0.0}
+SerializedVersion: {Stride: 4.0.0.0}
 Tags: []
 ColliderShapes:
     6de7a26fa3bab5b47ce58abdb3f391c3: !ConvexHullColliderShapeDesc
@@ -12,11 +12,4 @@ ColliderShapes:
         Scaling: {X: 1.0, Y: 1.0, Z: 1.0}
         Margin: 0.04
         Decomposition:
-            Depth: 10
-            PosSampling: 10
-            AngleSampling: 10
-            PosRefine: 5
-            AngleRefine: 5
-            Alpha: 0.01
-            Threshold: 0.01
             Enabled: true

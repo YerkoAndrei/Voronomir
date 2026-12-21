@@ -1,6 +1,6 @@
 !Model
 Id: 15e1b3a3-7e75-4219-8747-df1542baf9d4
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Robot.glb
 Skeleton: null
@@ -15,5 +15,6 @@ Materials:
         MaterialInstance:
             Material: e2c5ee19-5f38-453a-9174-62b3de5883f2:Modelos/Enemigos/Robot/Materiales/Deco
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     7d1e06603c3a2cf6241f929c75692b36~Robot.glb: 8e4a52d880e451810230f2866cccf1e4

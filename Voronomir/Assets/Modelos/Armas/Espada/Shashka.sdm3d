@@ -1,6 +1,6 @@
 !Model
 Id: af94209d-bf15-4fe0-be2a-de8f4f8d2b4a
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Shashka.glb
 Skeleton: null
@@ -15,5 +15,6 @@ Materials:
         MaterialInstance:
             Material: "6b306a2c-6164-44b6-b917-604fac8cd757:Modelos/Armas/Espada/Materiales/Puño"
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     f48bf3acea0b15a4ff9602f06e1d7b4d~Shashka.glb: eaaa2e42cd4eec02215043f938e45b5f

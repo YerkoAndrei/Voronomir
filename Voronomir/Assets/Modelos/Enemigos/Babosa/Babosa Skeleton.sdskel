@@ -1,6 +1,6 @@
 !Skeleton
 Id: dca256e8-9683-4a51-b804-38239426f6a4
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Babosa.glb
 PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
@@ -17,5 +17,6 @@ Nodes:
     9acd877a246ea0c901299fed5f496cc5: {Name: cola_01, Depth: 1}
     c10fd9825cb1eae1fb608f6ebf595075: {Name: cola_02, Depth: 2}
     988dd2dee685a5da13fd54a905d5370e: {Name: cola_03, Depth: 3}
+HumanoidBones: {}
 ~SourceHashes:
     5406758d09147e905554537e33247799~Babosa.glb: fc1ad215efe379e56bf43346a3dd2e0d

@@ -1,6 +1,6 @@
 !Model
 Id: e1d41a8b-2723-4a8b-9f40-144593f8145b
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file PTRD.glb
 Skeleton: null
@@ -15,5 +15,6 @@ Materials:
         MaterialInstance:
             Material: 360d40f9-d44e-4040-a52d-624fdef91104:Modelos/Armas/Rifle/Materiales/Madera
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     9039b67853ddfec01fcc96bc69d29e42~PTRD.glb: bb5624c318f232f78b507f29fe5c8743

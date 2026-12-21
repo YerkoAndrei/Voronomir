@@ -1,6 +1,6 @@
 !Model
 Id: 3fb5550c-9e46-454e-a636-e6798f0bac5f
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Escudo.glb
 Skeleton: null
@@ -11,5 +11,6 @@ Materials:
         MaterialInstance:
             Material: 7020b478-a25c-4ca7-8b5e-beb3e7d9bf6c:Modelos/Enemigos/Cerebro/Materiales/Escudo
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     60aab2231ba2fb5941e7d64101595ced~Escudo.glb: 036bc5135bbc1d625d1dcaba1e737cc6

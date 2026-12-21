@@ -1,6 +1,6 @@
 !Model
 Id: 2240dbb9-9c28-4b17-99ec-f7f1887d9ea8
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Sala1.glb
 Skeleton: null
@@ -19,5 +19,6 @@ Materials:
         MaterialInstance:
             Material: a7da7e5f-ddb1-498c-aeda-8cac30575416:Materiales/Mapa/Piso1
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     4198101db7c50f21edd47e7f810fbd1d~Sala1.glb: 0e8b39313853ccdbd167b00d52a5983a

@@ -1,6 +1,6 @@
 !Model
 Id: 440cbaed-3492-4a7f-8695-02ab886f0bfe
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Rapidez.glb
 Skeleton: null
@@ -15,5 +15,6 @@ Materials:
         MaterialInstance:
             Material: 1d2bad36-6ad0-469b-89af-5007737a3b10:Materiales/Metal
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     7228d0ec6f471878308c5dda68de25bd~Rapidez.glb: 9a1ffa554f40b1f69b787ee8770d602c

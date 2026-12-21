@@ -1,6 +1,6 @@
 !Model
 Id: 00e3d6aa-59e1-4226-9f7a-1055b165e111
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Pulga.glb
 Skeleton: efc69f95-54aa-405b-a914-b0cafb249827:Modelos/Enemigos/Pulga/Pulga Skeleton
@@ -15,5 +15,6 @@ Materials:
         MaterialInstance:
             Material: 119d0636-a10f-46c1-b117-8d43cb45e559:Modelos/Enemigos/Pulga/Materiales/Patas
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     e31590d748648a3e5c5f82888551c151~Pulga.glb: 1aaa5a61d8a6dccb14f691b4332f6f60

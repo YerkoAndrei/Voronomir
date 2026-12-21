@@ -1,6 +1,6 @@
 !Model
 Id: f218e192-c37d-4a6d-8384-1bf3ce3ba843
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file PuertaSala3.glb
 Skeleton: null
@@ -11,5 +11,6 @@ Materials:
         MaterialInstance:
             Material: a74e9499-aeb8-4eb6-9dcb-3013ae429bc1:Materiales/Mapa/Muro
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     8890eb97002ed3e9fc5d162fdb23959d~PuertaSala3.glb: 19b13b542160c4b6302fb82cfe9a2a33

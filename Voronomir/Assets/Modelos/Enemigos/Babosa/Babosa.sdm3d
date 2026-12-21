@@ -1,6 +1,6 @@
 !Model
 Id: e5264c9f-ce07-44c3-804e-cfe48eae8f2a
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Babosa.glb
 Skeleton: dca256e8-9683-4a51-b804-38239426f6a4:Modelos/Enemigos/Babosa/Babosa Skeleton
@@ -19,5 +19,6 @@ Materials:
         MaterialInstance:
             Material: 2e6b79b3-444f-480e-991b-87f3e1349d2c:Modelos/Enemigos/Babosa/Materiales/Carne
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     cf5ae6101ef2dd1e8c521b5e62ee8fb6~Babosa.glb: fc1ad215efe379e56bf43346a3dd2e0d

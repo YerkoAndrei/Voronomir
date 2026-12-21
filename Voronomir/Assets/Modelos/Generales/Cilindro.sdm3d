@@ -1,6 +1,6 @@
 !Model
 Id: 4e2549b4-1cf5-4162-9f14-1a8757e5494a
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Cilindro.glb
 Skeleton: null
@@ -12,5 +12,6 @@ Materials:
             Material: null
 DeduplicateMaterials: false
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     d75d068806fecd3416a2914fc096fd00~Cilindro.glb: f6aa0cc5f88f5551a1b7a89823f2e1af

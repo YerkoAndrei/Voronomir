@@ -1,6 +1,6 @@
 !Model
 Id: fbdfc454-c90b-4a61-b520-bfab65962a19
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file "Botón.glb"
 Skeleton: null
@@ -11,5 +11,6 @@ Materials:
         MaterialInstance:
             Material: b7e056c4-b8af-47da-855f-2941d34898ee:Materiales/Llaves/Llave
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     "2959517a6844adf3d20c947a34c2cf30~Botón.glb": 88ec29a7c4960a91019c0090c4c38ada

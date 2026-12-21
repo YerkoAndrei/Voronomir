@@ -1,6 +1,6 @@
 !Model
 Id: 314e89d9-f776-4b7a-a521-e4fe278cc1b5
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Zombi.glb
 Skeleton: c4b7cb8e-8aca-49cd-8d06-c4fdbdf2f2b6:Modelos/Enemigos/Zombi/Zombi Skeleton
@@ -15,5 +15,6 @@ Materials:
         MaterialInstance:
             Material: a2fab130-c10d-4823-81cd-961fe67340fc:Modelos/Enemigos/Zombi/Materiales/Hueso
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     67d44db6230c41d009815b6fbf12837d~Zombi.glb: c0223ea67403cecb66a5f8b67c45ac06

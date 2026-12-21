@@ -1,6 +1,6 @@
 !Model
 Id: da73348f-10e1-483f-a717-bbab57d625cc
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Puerta.glb
 Skeleton: null
@@ -15,5 +15,6 @@ Materials:
         MaterialInstance:
             Material: b7e056c4-b8af-47da-855f-2941d34898ee:Materiales/Llaves/Llave
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     1d2646f431dd74fe41676589c396d533~Puerta.glb: 8baae058cd723981731e49f69a2c136e

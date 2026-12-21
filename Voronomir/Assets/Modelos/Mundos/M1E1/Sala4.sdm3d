@@ -1,6 +1,6 @@
 !Model
 Id: fd9a6513-12fd-4efb-bd26-55ff3007e161
-SerializedVersion: {Stride: 2.0.0.0}
+SerializedVersion: {Stride: 2.1.0.0}
 Tags: []
 Source: !file Sala4.glb
 Skeleton: null
@@ -15,5 +15,6 @@ Materials:
         MaterialInstance:
             Material: 84506824-2a94-4d6a-a66a-1eb628a1532b:Materiales/Mapa/Techo
 Modifiers: {}
+ImportMorphTargets: false
 ~SourceHashes:
     3d5bd461a270fce65aa5b79cb0fc7b91~Sala4.glb: eaf7067ba154e258cdc9eb697c090e80
